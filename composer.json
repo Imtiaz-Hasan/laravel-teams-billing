@@ -1,0 +1,43 @@
+{
+    "name": "yourvendor/laravel-teams-billing",
+    "description": "Teams, roles, invitations, Stripe-backed plans, and an audit log for multi-tenant Laravel apps.",
+    "keywords": ["laravel", "teams", "multi-tenant", "roles", "billing", "stripe"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2|^8.3",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/contracts": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Crewkit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Crewkit\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Crewkit\\CrewkitServiceProvider"
+            ],
+            "aliases": {
+                "Crewkit": "Crewkit\\Facades\\Crewkit"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
